@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ladder-gsea
 =======
 # LADDER · `ladder-gsea`
@@ -173,4 +172,3 @@ If you use LADDER in your research, please cite:
 ## License
 
 MIT
->>>>>>> da34f71 (Initial commit)
