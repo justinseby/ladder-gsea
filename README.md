@@ -1,6 +1,4 @@
 # ladder-gsea
-=======
-# LADDER · `ladder-gsea`
 
 **Literature-Assisted Dual-annotation and Evidence-based Reasoning**
 
